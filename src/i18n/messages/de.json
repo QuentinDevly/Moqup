@@ -1,0 +1,337 @@
+{
+  "common": {
+    "appName": "Moqup",
+    "loading": "Laden...",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "delete": "Loschen",
+    "edit": "Bearbeiten",
+    "create": "Erstellen",
+    "confirm": "Bestatigen",
+    "close": "Schliessen",
+    "back": "Zuruck",
+    "next": "Weiter",
+    "previous": "Zuruck",
+    "search": "Suchen",
+    "filter": "Filtern",
+    "sort": "Sortieren",
+    "refresh": "Aktualisieren",
+    "copy": "Kopieren",
+    "share": "Teilen",
+    "download": "Herunterladen",
+    "upload": "Hochladen",
+    "preview": "Vorschau",
+    "submit": "Absenden",
+    "reset": "Zurucksetzen",
+    "yes": "Ja",
+    "no": "Nein",
+    "or": "oder",
+    "and": "und",
+    "all": "Alle",
+    "none": "Keine",
+    "more": "Mehr",
+    "less": "Weniger",
+    "showMore": "Mehr anzeigen",
+    "showLess": "Weniger anzeigen",
+    "selectAll": "Alle auswahlen",
+    "deselectAll": "Alle abwahlen",
+    "language": "Sprache",
+    "changeLanguage": "Sprache andern",
+    "file": {
+      "one": "{count} Datei",
+      "other": "{count} Dateien"
+    },
+    "item": {
+      "one": "{count} Element",
+      "other": "{count} Elemente"
+    },
+    "date": {
+      "today": "Heute",
+      "yesterday": "Gestern",
+      "tomorrow": "Morgen",
+      "thisWeek": "Diese Woche",
+      "lastWeek": "Letzte Woche",
+      "thisMonth": "Diesen Monat",
+      "lastMonth": "Letzten Monat",
+      "relative": {
+        "justNow": "Gerade eben",
+        "minutesAgo": "Vor {count} Minute(n)",
+        "hoursAgo": "Vor {count} Stunde(n)",
+        "daysAgo": "Vor {count} Tag(en)"
+      }
+    }
+  },
+  "auth": {
+    "login": "Anmelden",
+    "logout": "Abmelden",
+    "register": "Registrieren",
+    "forgotPassword": "Passwort vergessen?",
+    "resetPassword": "Passwort zurucksetzen",
+    "email": "E-Mail-Adresse",
+    "password": "Passwort",
+    "confirmPassword": "Passwort bestatigen",
+    "rememberMe": "Angemeldet bleiben",
+    "noAccount": "Noch kein Konto?",
+    "hasAccount": "Bereits ein Konto?",
+    "loginWith": "Mit {provider} anmelden",
+    "orContinueWith": "Oder fortfahren mit",
+    "verifyEmail": "E-Mail bestatigen",
+    "verifyEmailSent": "Eine Bestatigungs-E-Mail wurde an {email} gesendet",
+    "welcomeBack": "Willkommen zuruck!",
+    "createAccount": "Konto erstellen",
+    "accountCreated": "Konto erfolgreich erstellt"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Hallo {name}!",
+    "welcomeBack": "Willkommen zuruck, {name}",
+    "overview": "Ubersicht",
+    "recentProjects": "Neueste Projekte",
+    "recentActivity": "Neueste Aktivitat",
+    "quickActions": "Schnellaktionen",
+    "stats": {
+      "projects": "Projekte",
+      "annotations": "Anmerkungen",
+      "clients": "Kunden",
+      "pending": "Ausstehend",
+      "approved": "Genehmigt",
+      "totalViews": "Gesamtaufrufe"
+    },
+    "newProject": "Neues Projekt",
+    "allProjects": "Alle Projekte",
+    "noProjects": "Noch keine Projekte",
+    "createFirst": "Erstelle dein erstes Projekt, um zu beginnen",
+    "searchProjects": "Projekte suchen...",
+    "filterByStatus": "Nach Status filtern",
+    "sortBy": "Sortieren nach",
+    "gridView": "Rasteransicht",
+    "listView": "Listenansicht"
+  },
+  "projects": {
+    "title": "Projekte",
+    "create": "Projekt erstellen",
+    "edit": "Projekt bearbeiten",
+    "delete": "Projekt loschen",
+    "deleteConfirm": "Bist du sicher, dass du dieses Projekt loschen mochtest?",
+    "deleteWarning": "Diese Aktion kann nicht ruckgangig gemacht werden. Alle Mockups und Anmerkungen werden geloscht.",
+    "name": "Projektname",
+    "description": "Beschreibung",
+    "client": "Kunde",
+    "status": {
+      "label": "Status",
+      "draft": "Entwurf",
+      "inReview": "In Prufung",
+      "approved": "Genehmigt",
+      "archived": "Archiviert"
+    },
+    "visibility": {
+      "label": "Sichtbarkeit",
+      "private": "Privat",
+      "public": "Offentlich",
+      "shared": "Geteilt"
+    },
+    "mockups": "Mockups",
+    "addMockup": "Mockup hinzufugen",
+    "uploadMockup": "Mockup hochladen",
+    "noMockups": "Keine Mockups in diesem Projekt",
+    "members": "Mitglieder",
+    "addMember": "Mitglied hinzufugen",
+    "settings": "Projekteinstellungen",
+    "share": "Projekt teilen",
+    "shareLink": "Freigabelink",
+    "copyLink": "Link kopieren",
+    "linkCopied": "Link kopiert!",
+    "createdAt": "Erstellt am",
+    "updatedAt": "Aktualisiert am",
+    "lastActivity": "Letzte Aktivitat"
+  },
+  "annotations": {
+    "title": "Anmerkungen",
+    "add": "Anmerkung hinzufugen",
+    "edit": "Anmerkung bearbeiten",
+    "delete": "Anmerkung loschen",
+    "reply": "Antworten",
+    "resolve": "Erledigen",
+    "unresolve": "Wiedereroffnen",
+    "resolved": "Erledigt",
+    "unresolved": "Unerledigt",
+    "comment": "Kommentar",
+    "placeholder": "Kommentar hinzufugen...",
+    "noAnnotations": "Noch keine Anmerkungen",
+    "clickToAdd": "Klicke auf das Mockup, um eine Anmerkung hinzuzufugen",
+    "showResolved": "Erledigte Anmerkungen anzeigen",
+    "hideResolved": "Erledigte Anmerkungen ausblenden",
+    "allAnnotations": "Alle Anmerkungen",
+    "myAnnotations": "Meine Anmerkungen",
+    "filter": {
+      "all": "Alle",
+      "open": "Offen",
+      "resolved": "Erledigt"
+    },
+    "priority": {
+      "label": "Prioritat",
+      "low": "Niedrig",
+      "medium": "Mittel",
+      "high": "Hoch",
+      "critical": "Kritisch"
+    }
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "general": "Allgemein",
+    "account": "Konto",
+    "profile": "Profil",
+    "notifications": "Benachrichtigungen",
+    "security": "Sicherheit",
+    "billing": "Abrechnung",
+    "team": "Team",
+    "integrations": "Integrationen",
+    "appearance": "Erscheinungsbild",
+    "language": "Sprache",
+    "theme": {
+      "label": "Design",
+      "light": "Hell",
+      "dark": "Dunkel",
+      "system": "System"
+    },
+    "profile": {
+      "name": "Name",
+      "email": "E-Mail",
+      "avatar": "Profilbild",
+      "changeAvatar": "Foto andern",
+      "bio": "Bio",
+      "company": "Unternehmen",
+      "website": "Website",
+      "location": "Standort"
+    },
+    "notifications": {
+      "email": "E-Mail-Benachrichtigungen",
+      "push": "Push-Benachrichtigungen",
+      "inApp": "In-App-Benachrichtigungen",
+      "newAnnotation": "Neue Anmerkung",
+      "annotationReply": "Antwort auf Anmerkung",
+      "projectInvite": "Projekteinladung",
+      "weeklyDigest": "Wochentliche Zusammenfassung"
+    },
+    "security": {
+      "changePassword": "Passwort andern",
+      "currentPassword": "Aktuelles Passwort",
+      "newPassword": "Neues Passwort",
+      "confirmNewPassword": "Neues Passwort bestatigen",
+      "twoFactor": "Zwei-Faktor-Authentifizierung",
+      "enable2FA": "2FA aktivieren",
+      "disable2FA": "2FA deaktivieren",
+      "sessions": "Aktive Sitzungen",
+      "revokeAll": "Alle Sitzungen widerrufen"
+    },
+    "billing": {
+      "plan": "Aktueller Plan",
+      "upgrade": "Upgrade",
+      "downgrade": "Downgrade",
+      "cancel": "Abonnement kundigen",
+      "invoices": "Rechnungen",
+      "paymentMethod": "Zahlungsmethode",
+      "addPaymentMethod": "Zahlungsmethode hinzufugen"
+    },
+    "team": {
+      "members": "Teammitglieder",
+      "invite": "Mitglied einladen",
+      "role": "Rolle",
+      "roles": {
+        "owner": "Eigentumer",
+        "admin": "Administrator",
+        "member": "Mitglied",
+        "viewer": "Betrachter"
+      },
+      "remove": "Aus Team entfernen",
+      "leave": "Team verlassen"
+    },
+    "saved": "Einstellungen gespeichert",
+    "saveError": "Fehler beim Speichern der Einstellungen"
+  },
+  "errors": {
+    "generic": "Ein Fehler ist aufgetreten",
+    "network": "Verbindungsfehler",
+    "notFound": "Seite nicht gefunden",
+    "unauthorized": "Nicht autorisiert",
+    "forbidden": "Zugriff verweigert",
+    "serverError": "Serverfehler",
+    "validation": "Validierungsfehler",
+    "required": "Dieses Feld ist erforderlich",
+    "invalidEmail": "Ungultige E-Mail-Adresse",
+    "invalidPassword": "Das Passwort muss mindestens 8 Zeichen lang sein",
+    "passwordMismatch": "Die Passworter stimmen nicht uberein",
+    "tryAgain": "Bitte versuche es erneut",
+    "contactSupport": "Wenn das Problem weiterhin besteht, kontaktiere den Support",
+    "sessionExpired": "Deine Sitzung ist abgelaufen",
+    "pleaseLogin": "Bitte melde dich erneut an",
+    "fileTooBig": "Die Datei ist zu gross (max {size})",
+    "invalidFileType": "Nicht unterstutzter Dateityp",
+    "uploadFailed": "Upload fehlgeschlagen",
+    "deleteFailed": "Loschen fehlgeschlagen",
+    "saveFailed": "Speichern fehlgeschlagen",
+    "loadFailed": "Laden fehlgeschlagen"
+  },
+  "emails": {
+    "greeting": "Hallo {name},",
+    "signature": "Das Moqup-Team",
+    "footer": "Diese E-Mail wurde von Moqup gesendet. Wenn du diese E-Mails nicht mehr erhalten mochtest, kannst du deine Benachrichtigungseinstellungen andern.",
+    "welcome": {
+      "subject": "Willkommen bei Moqup!",
+      "title": "Willkommen bei Moqup",
+      "body": "Wir freuen uns, dich bei uns zu haben! Du kannst jetzt deine ersten Projekte erstellen und mit deinen Kunden zusammenarbeiten.",
+      "cta": "Loslegen"
+    },
+    "projectInvite": {
+      "subject": "Du wurdest zum Projekt {projectName} eingeladen",
+      "title": "Projekteinladung",
+      "body": "{inviterName} hat dich eingeladen, dem Projekt \"{projectName}\" auf Moqup beizutreten.",
+      "cta": "Projekt ansehen"
+    },
+    "newAnnotation": {
+      "subject": "Neue Anmerkung auf {mockupName}",
+      "title": "Neue Anmerkung",
+      "body": "{authorName} hat eine Anmerkung auf dem Mockup \"{mockupName}\" hinzugefugt.",
+      "cta": "Anmerkung ansehen"
+    },
+    "annotationReply": {
+      "subject": "Neue Antwort auf deine Anmerkung",
+      "title": "Antwort auf deine Anmerkung",
+      "body": "{authorName} hat auf deine Anmerkung auf \"{mockupName}\" geantwortet.",
+      "cta": "Antwort ansehen"
+    },
+    "passwordReset": {
+      "subject": "Passwort zurucksetzen",
+      "title": "Setze dein Passwort zuruck",
+      "body": "Du hast angefordert, dein Passwort zuruckzusetzen. Klicke auf den Button unten, um ein neues Passwort zu erstellen.",
+      "cta": "Passwort zurucksetzen",
+      "expiry": "Dieser Link lauft in 24 Stunden ab."
+    },
+    "weeklyDigest": {
+      "subject": "Deine wochentliche Zusammenfassung",
+      "title": "Wochentliche Zusammenfassung",
+      "body": "Hier ist eine Ubersicht uber die Aktivitaten deiner Projekte in dieser Woche.",
+      "projectsCreated": "{count} Projekt(e) erstellt",
+      "annotationsAdded": "{count} Anmerkung(en) hinzugefugt",
+      "annotationsResolved": "{count} Anmerkung(en) erledigt"
+    }
+  },
+  "seo": {
+    "home": {
+      "title": "Moqup - Kundenfeedback, vereinfacht",
+      "description": "Teile deine Mockups, erhalte prazise Anmerkungen, liefere schneller. Das Review-Tool fur kreative Freelancer."
+    },
+    "dashboard": {
+      "title": "Dashboard | Moqup",
+      "description": "Verwalte deine Projekte und arbeite mit deinen Kunden auf Moqup zusammen."
+    },
+    "projects": {
+      "title": "Projekte | Moqup",
+      "description": "Sieh dir alle deine Design-Projekte auf Moqup an und verwalte sie."
+    },
+    "settings": {
+      "title": "Einstellungen | Moqup",
+      "description": "Konfiguriere dein Konto und deine Einstellungen auf Moqup."
+    }
+  }
+}

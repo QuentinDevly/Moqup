@@ -1,0 +1,337 @@
+{
+  "common": {
+    "appName": "Moqup",
+    "loading": "Cargando...",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "create": "Crear",
+    "confirm": "Confirmar",
+    "close": "Cerrar",
+    "back": "Volver",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "sort": "Ordenar",
+    "refresh": "Actualizar",
+    "copy": "Copiar",
+    "share": "Compartir",
+    "download": "Descargar",
+    "upload": "Subir",
+    "preview": "Vista previa",
+    "submit": "Enviar",
+    "reset": "Restablecer",
+    "yes": "Si",
+    "no": "No",
+    "or": "o",
+    "and": "y",
+    "all": "Todo",
+    "none": "Ninguno",
+    "more": "Mas",
+    "less": "Menos",
+    "showMore": "Ver mas",
+    "showLess": "Ver menos",
+    "selectAll": "Seleccionar todo",
+    "deselectAll": "Deseleccionar todo",
+    "language": "Idioma",
+    "changeLanguage": "Cambiar idioma",
+    "file": {
+      "one": "{count} archivo",
+      "other": "{count} archivos"
+    },
+    "item": {
+      "one": "{count} elemento",
+      "other": "{count} elementos"
+    },
+    "date": {
+      "today": "Hoy",
+      "yesterday": "Ayer",
+      "tomorrow": "Manana",
+      "thisWeek": "Esta semana",
+      "lastWeek": "La semana pasada",
+      "thisMonth": "Este mes",
+      "lastMonth": "El mes pasado",
+      "relative": {
+        "justNow": "Ahora mismo",
+        "minutesAgo": "Hace {count} minuto(s)",
+        "hoursAgo": "Hace {count} hora(s)",
+        "daysAgo": "Hace {count} dia(s)"
+      }
+    }
+  },
+  "auth": {
+    "login": "Iniciar sesion",
+    "logout": "Cerrar sesion",
+    "register": "Registrarse",
+    "forgotPassword": "Olvidaste tu contrasena?",
+    "resetPassword": "Restablecer contrasena",
+    "email": "Correo electronico",
+    "password": "Contrasena",
+    "confirmPassword": "Confirmar contrasena",
+    "rememberMe": "Recordarme",
+    "noAccount": "No tienes cuenta?",
+    "hasAccount": "Ya tienes una cuenta?",
+    "loginWith": "Iniciar sesion con {provider}",
+    "orContinueWith": "O continuar con",
+    "verifyEmail": "Verifica tu correo",
+    "verifyEmailSent": "Se ha enviado un correo de verificacion a {email}",
+    "welcomeBack": "Bienvenido de nuevo!",
+    "createAccount": "Crear una cuenta",
+    "accountCreated": "Cuenta creada exitosamente"
+  },
+  "dashboard": {
+    "title": "Panel de control",
+    "welcome": "Hola {name}!",
+    "welcomeBack": "Bienvenido de nuevo, {name}",
+    "overview": "Resumen",
+    "recentProjects": "Proyectos recientes",
+    "recentActivity": "Actividad reciente",
+    "quickActions": "Acciones rapidas",
+    "stats": {
+      "projects": "Proyectos",
+      "annotations": "Anotaciones",
+      "clients": "Clientes",
+      "pending": "Pendientes",
+      "approved": "Aprobados",
+      "totalViews": "Vistas totales"
+    },
+    "newProject": "Nuevo proyecto",
+    "allProjects": "Todos los proyectos",
+    "noProjects": "Aun no hay proyectos",
+    "createFirst": "Crea tu primer proyecto para comenzar",
+    "searchProjects": "Buscar proyectos...",
+    "filterByStatus": "Filtrar por estado",
+    "sortBy": "Ordenar por",
+    "gridView": "Vista de cuadricula",
+    "listView": "Vista de lista"
+  },
+  "projects": {
+    "title": "Proyectos",
+    "create": "Crear proyecto",
+    "edit": "Editar proyecto",
+    "delete": "Eliminar proyecto",
+    "deleteConfirm": "Estas seguro de que quieres eliminar este proyecto?",
+    "deleteWarning": "Esta accion no se puede deshacer. Todas las maquetas y anotaciones seran eliminadas.",
+    "name": "Nombre del proyecto",
+    "description": "Descripcion",
+    "client": "Cliente",
+    "status": {
+      "label": "Estado",
+      "draft": "Borrador",
+      "inReview": "En revision",
+      "approved": "Aprobado",
+      "archived": "Archivado"
+    },
+    "visibility": {
+      "label": "Visibilidad",
+      "private": "Privado",
+      "public": "Publico",
+      "shared": "Compartido"
+    },
+    "mockups": "Maquetas",
+    "addMockup": "Anadir maqueta",
+    "uploadMockup": "Subir maqueta",
+    "noMockups": "No hay maquetas en este proyecto",
+    "members": "Miembros",
+    "addMember": "Anadir miembro",
+    "settings": "Configuracion del proyecto",
+    "share": "Compartir proyecto",
+    "shareLink": "Enlace para compartir",
+    "copyLink": "Copiar enlace",
+    "linkCopied": "Enlace copiado!",
+    "createdAt": "Creado el",
+    "updatedAt": "Actualizado el",
+    "lastActivity": "Ultima actividad"
+  },
+  "annotations": {
+    "title": "Anotaciones",
+    "add": "Anadir anotacion",
+    "edit": "Editar anotacion",
+    "delete": "Eliminar anotacion",
+    "reply": "Responder",
+    "resolve": "Resolver",
+    "unresolve": "Reabrir",
+    "resolved": "Resuelta",
+    "unresolved": "Sin resolver",
+    "comment": "Comentario",
+    "placeholder": "Anade tu comentario...",
+    "noAnnotations": "Aun no hay anotaciones",
+    "clickToAdd": "Haz clic en la maqueta para anadir una anotacion",
+    "showResolved": "Mostrar anotaciones resueltas",
+    "hideResolved": "Ocultar anotaciones resueltas",
+    "allAnnotations": "Todas las anotaciones",
+    "myAnnotations": "Mis anotaciones",
+    "filter": {
+      "all": "Todas",
+      "open": "Abiertas",
+      "resolved": "Resueltas"
+    },
+    "priority": {
+      "label": "Prioridad",
+      "low": "Baja",
+      "medium": "Media",
+      "high": "Alta",
+      "critical": "Critica"
+    }
+  },
+  "settings": {
+    "title": "Configuracion",
+    "general": "General",
+    "account": "Cuenta",
+    "profile": "Perfil",
+    "notifications": "Notificaciones",
+    "security": "Seguridad",
+    "billing": "Facturacion",
+    "team": "Equipo",
+    "integrations": "Integraciones",
+    "appearance": "Apariencia",
+    "language": "Idioma",
+    "theme": {
+      "label": "Tema",
+      "light": "Claro",
+      "dark": "Oscuro",
+      "system": "Sistema"
+    },
+    "profile": {
+      "name": "Nombre",
+      "email": "Email",
+      "avatar": "Foto de perfil",
+      "changeAvatar": "Cambiar foto",
+      "bio": "Bio",
+      "company": "Empresa",
+      "website": "Sitio web",
+      "location": "Ubicacion"
+    },
+    "notifications": {
+      "email": "Notificaciones por email",
+      "push": "Notificaciones push",
+      "inApp": "Notificaciones en la app",
+      "newAnnotation": "Nueva anotacion",
+      "annotationReply": "Respuesta a anotacion",
+      "projectInvite": "Invitacion a proyecto",
+      "weeklyDigest": "Resumen semanal"
+    },
+    "security": {
+      "changePassword": "Cambiar contrasena",
+      "currentPassword": "Contrasena actual",
+      "newPassword": "Nueva contrasena",
+      "confirmNewPassword": "Confirmar nueva contrasena",
+      "twoFactor": "Autenticacion de dos factores",
+      "enable2FA": "Activar 2FA",
+      "disable2FA": "Desactivar 2FA",
+      "sessions": "Sesiones activas",
+      "revokeAll": "Revocar todas las sesiones"
+    },
+    "billing": {
+      "plan": "Plan actual",
+      "upgrade": "Mejorar plan",
+      "downgrade": "Reducir plan",
+      "cancel": "Cancelar suscripcion",
+      "invoices": "Facturas",
+      "paymentMethod": "Metodo de pago",
+      "addPaymentMethod": "Anadir metodo de pago"
+    },
+    "team": {
+      "members": "Miembros del equipo",
+      "invite": "Invitar miembro",
+      "role": "Rol",
+      "roles": {
+        "owner": "Propietario",
+        "admin": "Administrador",
+        "member": "Miembro",
+        "viewer": "Lector"
+      },
+      "remove": "Eliminar del equipo",
+      "leave": "Abandonar equipo"
+    },
+    "saved": "Configuracion guardada",
+    "saveError": "Error al guardar la configuracion"
+  },
+  "errors": {
+    "generic": "Ha ocurrido un error",
+    "network": "Error de conexion",
+    "notFound": "Pagina no encontrada",
+    "unauthorized": "No autorizado",
+    "forbidden": "Acceso denegado",
+    "serverError": "Error del servidor",
+    "validation": "Error de validacion",
+    "required": "Este campo es obligatorio",
+    "invalidEmail": "Correo electronico invalido",
+    "invalidPassword": "La contrasena debe tener al menos 8 caracteres",
+    "passwordMismatch": "Las contrasenas no coinciden",
+    "tryAgain": "Por favor, intentalo de nuevo",
+    "contactSupport": "Si el problema persiste, contacta con soporte",
+    "sessionExpired": "Tu sesion ha expirado",
+    "pleaseLogin": "Por favor, inicia sesion de nuevo",
+    "fileTooBig": "El archivo es demasiado grande (max {size})",
+    "invalidFileType": "Tipo de archivo no soportado",
+    "uploadFailed": "Error al subir",
+    "deleteFailed": "Error al eliminar",
+    "saveFailed": "Error al guardar",
+    "loadFailed": "Error al cargar"
+  },
+  "emails": {
+    "greeting": "Hola {name},",
+    "signature": "El equipo de Moqup",
+    "footer": "Este correo fue enviado por Moqup. Si ya no deseas recibir estos correos, puedes cambiar tus preferencias de notificacion.",
+    "welcome": {
+      "subject": "Bienvenido a Moqup!",
+      "title": "Bienvenido a Moqup",
+      "body": "Estamos encantados de tenerte! Ya puedes crear tus primeros proyectos y empezar a colaborar con tus clientes.",
+      "cta": "Comenzar"
+    },
+    "projectInvite": {
+      "subject": "Has sido invitado al proyecto {projectName}",
+      "title": "Invitacion al proyecto",
+      "body": "{inviterName} te ha invitado a unirte al proyecto \"{projectName}\" en Moqup.",
+      "cta": "Ver proyecto"
+    },
+    "newAnnotation": {
+      "subject": "Nueva anotacion en {mockupName}",
+      "title": "Nueva anotacion",
+      "body": "{authorName} ha anadido una anotacion en la maqueta \"{mockupName}\".",
+      "cta": "Ver anotacion"
+    },
+    "annotationReply": {
+      "subject": "Nueva respuesta a tu anotacion",
+      "title": "Respuesta a tu anotacion",
+      "body": "{authorName} ha respondido a tu anotacion en \"{mockupName}\".",
+      "cta": "Ver respuesta"
+    },
+    "passwordReset": {
+      "subject": "Restablece tu contrasena",
+      "title": "Restablecer tu contrasena",
+      "body": "Has solicitado restablecer tu contrasena. Haz clic en el boton de abajo para crear una nueva contrasena.",
+      "cta": "Restablecer contrasena",
+      "expiry": "Este enlace expira en 24 horas."
+    },
+    "weeklyDigest": {
+      "subject": "Tu resumen semanal",
+      "title": "Resumen de la semana",
+      "body": "Aqui tienes un resumen de la actividad de tus proyectos esta semana.",
+      "projectsCreated": "{count} proyecto(s) creado(s)",
+      "annotationsAdded": "{count} anotacion(es) anadida(s)",
+      "annotationsResolved": "{count} anotacion(es) resuelta(s)"
+    }
+  },
+  "seo": {
+    "home": {
+      "title": "Moqup - Comentarios de clientes, simplificados",
+      "description": "Comparte tus maquetas, recibe anotaciones precisas, entrega mas rapido. La herramienta de revision para freelancers creativos."
+    },
+    "dashboard": {
+      "title": "Panel de control | Moqup",
+      "description": "Gestiona tus proyectos y colabora con tus clientes en Moqup."
+    },
+    "projects": {
+      "title": "Proyectos | Moqup",
+      "description": "Consulta y gestiona todos tus proyectos de diseno en Moqup."
+    },
+    "settings": {
+      "title": "Configuracion | Moqup",
+      "description": "Configura tu cuenta y tus preferencias en Moqup."
+    }
+  }
+}
